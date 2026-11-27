@@ -1,0 +1,95 @@
+.footer {
+  background: var(--espresso);
+  color: var(--ivory);
+  padding: 56px var(--gutter) 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 27px;
+}
+
+.footer__role {
+  font-size: 18px;
+  color: rgba(248, 243, 233, 0.72);
+}
+
+.footer__cols {
+  display: flex;
+  gap: 72px;
+}
+
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__label {
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--champagne);
+}
+
+.footer__col a,
+.footer__bottom a {
+  font-weight: 500;
+  font-size: 19px;
+  color: rgba(248, 243, 233, 0.72);
+  transition: color 0.2s ease;
+}
+
+.footer__col a:hover,
+.footer__bottom a:hover {
+  color: var(--champagne);
+}
+
+.footer__rule {
+  border: 0;
+  height: 1px;
+  margin: 0;
+  background: rgba(248, 243, 233, 0.15);
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  color: rgba(248, 243, 233, 0.72);
+}
+
+.footer__top-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 18px;
+  color: rgba(248, 243, 233, 0.72);
+  transition: color 0.2s ease;
+}
+
+.footer__top-btn:hover {
+  color: var(--champagne);
+}

@@ -1,0 +1,139 @@
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Fixed-height box you scroll inside, with a fade at the bottom */
+.timeline__scroll {
+  position: relative;
+  height: 600px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(185, 145, 79, 0.5) transparent;
+  -webkit-mask-image: linear-gradient(180deg, #000 82%, transparent);
+  mask-image: linear-gradient(180deg, #000 82%, transparent);
+  border-radius: 12px;
+}
+
+.timeline__track {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 40px 0 140px;
+}
+
+/* the gold centre line */
+.timeline__track::before {
+  content: '';
+  position: absolute;
+  top: 40px;
+  bottom: 60px;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-1px);
+  background: linear-gradient(180deg, rgba(185, 145, 79, 0.15), rgba(185, 145, 79, 0.6) 15%, rgba(185, 145, 79, 0.6) 85%, rgba(185, 145, 79, 0.15));
+}
+
+.timeline__item {
+  position: relative;
+  display: flex;
+  margin-bottom: 10px;
+}
+
+/* cards overlap vertically to make the zig-zag */
+.timeline__item + .timeline__item {
+  margin-top: -110px;
+}
+
+.timeline__item.is-left { justify-content: flex-start; }
+.timeline__item.is-right { justify-content: flex-end; }
+
+.timeline__card {
+  width: calc(50% - 40px);
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: rgba(248, 243, 233, 0.92);
+}
+
+.timeline__dot {
+  position: absolute;
+  left: 50%;
+  top: 30px;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 4px var(--ivory), 0 0 14px rgba(185, 145, 79, 0.45);
+}
+
+/* the little arm from card to dot */
+.timeline__item::after {
+  content: '';
+  position: absolute;
+  top: 38px;
+  width: 28px;
+  height: 2px;
+  background: rgba(185, 145, 79, 0.5);
+}
+
+.timeline__item.is-left::after { left: calc(50% - 40px); }
+.timeline__item.is-right::after { left: calc(50% + 12px); }
+
+.timeline__year {
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(185, 145, 79, 0.16);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 16px;
+  color: #8c6833;
+}
+
+.timeline__card h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.15;
+}
+
+.timeline__role {
+  margin: 0;
+  font-size: 16px;
+  color: #6b594a;
+}
+
+.timeline__role strong {
+  color: var(--espresso);
+  font-weight: 600;
+}
+
+.timeline__text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #4d4033;
+}
+
+.timeline__hint {
+  margin: -24px 0 0;
+  text-align: center;
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--gold);
+}
+
+/* Phones: one column, line on the left */
+@media (max-width: 760px) {
+  .timeline__track::before { left: 10px; }
+  .timeline__item + .timeline__item { margin-top: 24px; }
+  .timeline__item.is-right { justify-content: flex-start; }
+  .timeline__card { width: calc(100% - 40px); margin-left: 40px; }
+  .timeline__dot { left: 10px; }
+  .timeline__item::after { display: none; }
+}

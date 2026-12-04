@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — May Thinzar Htet</title>
+  <meta name="description" content="Web applications, games and design work." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&family=Caveat:wght@700&family=Kalam&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="portfolio">
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav">
+    <a href="index.html" class="nav__logo" aria-label="May Thinzar Htet — home">
+      <img src="assets/logo.png" alt="" width="58" height="40" />
+    </a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+      <span class="visually-hidden">Menu</span><span aria-hidden="true">☰</span>
+    </button>
+    <nav id="nav-links" class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="portfolio.html" class="nav__link is-active" aria-current="page">Portfolio</a>
+        <a href="achievements.html" class="nav__link">Achievements</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-enter">
+    <header class="page-header">
+      <div class="section-heading">
+        <p class="eyebrow">Portfolio</p>
+        <h1>My projects</h1>
+        <p>Web applications, games and design work: what each project does, the tools behind it and the part I played.</p>
+      </div>
+      <div class="pills" role="group" aria-label="Filter projects" data-filter-group="projects">
+          <button type="button" class="pill is-active" aria-pressed="true" data-filter="All">All <span class="pill__count">6</span></button>
+          <button type="button" class="pill" aria-pressed="false" data-filter="Web Applications">Web Applications <span class="pill__count">3</span></button>
+          <button type="button" class="pill" aria-pressed="false" data-filter="Web Games">Web Games <span class="pill__count">1</span></button>
+          <button type="button" class="pill" aria-pressed="false" data-filter="Game Development">Game Development <span class="pill__count">1</span></button>
+          <button type="button" class="pill" aria-pressed="false" data-filter="Graphic Design">Graphic Design <span class="pill__count">1</span></button>
+      </div>
+    </header>
+
+    <section class="section portfolio">
+      <div class="projects-grid" data-filter-target="projects">
+        <div class="reveal" style="--i: 0" data-cat="Web Applications">
+          <article class="card project">
+            <button type="button" class="project__image-btn" data-open="modal-foodhub" aria-label="Open FoodHub details">
+              <img class="project__image" src="assets/project-foodhub.png" alt="" loading="lazy" />
+            </button>
+            <div class="project__body">
+              <p class="project__type">Web Application</p>
+              <h3>FoodHub</h3>
+              <p class="project__text">A food discovery web app for browsing food stalls and exploring available dishes, built full-stack with MongoDB, Docker and a basic CI/CD pipeline.</p>
+              <ul class="chips project__chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>EJS</li><li>MongoDB</li><li>Docker</li><li>CI/CD</li></ul>
+              <div class="project__links">
+                <button type="button" class="text-link link-btn project__cs" data-open="modal-foodhub">View more <span class="project__arrow" aria-hidden="true">→</span></button>
+              <a class="text-link project__github" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="reveal" style="--i: 1" data-cat="Web Applications">
+          <article class="card project">
+            <button type="button" class="project__image-btn" data-open="modal-pawcare" aria-label="Open PawCare details">
+              <img class="project__image" src="assets/cs-pawcare.jpg" alt="" loading="lazy" />
+            </button>
+            <div class="project__body">
+              <p class="project__type">Web Application</p>
+              <h3>PawCare</h3>
+              <p class="project__text">A pet care management platform where users manage pet profiles and access pet-related services, with dynamic pages and a MySQL database.</p>
+              <ul class="chips project__chips"><li>MySQL</li><li>CSS</li><li>JavaScript</li><li>EJS</li></ul>
+              <div class="project__links">
+                <button type="button" class="text-link link-btn project__cs" data-open="modal-pawcare">View more <span class="project__arrow" aria-hidden="true">→</span></button>
+              <a class="text-link project__github" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="reveal" style="--i: 2" data-cat="Web Applications">
+          <article class="card project">
+            <button type="button" class="project__image-btn" data-open="modal-hexabloom" aria-label="Open HexaBloom details">
+              <img class="project__image" src="assets/project-hexabloom.png" alt="" loading="lazy" />
+            </button>
+            <div class="project__body">
+              <p class="project__type">Web Application</p>
+              <h3>HexaBloom</h3>
+              <p class="project__text">A student learning platform for study organisation, with homework tracking, notes, a calendar and an AI-powered assistant.</p>
+              <ul class="chips project__chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>EJS</li></ul>
+              <div class="project__links">
+                <button type="button" class="text-link link-btn project__cs" data-open="modal-hexabloom">View more <span class="project__arrow" aria-hidden="true">→</span></button>
+              <a class="text-link project__github" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="reveal" style="--i: 0" data-cat="Web Games">
+          <article class="card project">
+            <button type="button" class="project__image-btn" data-open="modal-phishing" aria-label="Open Phishing Game details">
+              <img class="project__image" src="assets/cs-phishing.jpg" alt="" loading="lazy" />
+            </button>
+            <div class="project__body">
+              <p class="project__type">Interactive Web Game</p>
+              <h3>Phishing Game</h3>
+              <p class="project__text">A story-driven web game that builds phishing awareness, using Firebase for data storage.</p>
+              <ul class="chips project__chips"><li>Firebase</li><li>CSS</li><li>JavaScript</li><li>EJS</li></ul>
+              <div class="project__links">
+                <button type="button" class="text-link link-btn project__cs" data-open="modal-phishing">View more <span class="project__arrow" aria-hidden="true">→</span></button>
+              <a class="text-link project__github" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="reveal" style="--i: 1" data-cat="Game Development">
+          <article class="card project">
+            <button type="button" class="project__image-btn" data-open="modal-boo-or-bust" aria-label="Open Boo or Bust details">
+              <img class="project__image" src="assets/project-boo-or-bust.png" alt="" loading="lazy" />
+            </button>
+            <div class="project__body">
+              <p class="project__type">Game Development</p>
+              <h3>Boo or Bust</h3>
+              <p class="project__text">A Halloween-themed escape adventure in Unity with interactive puzzles, character exploration and challenges, storing gameplay data in MongoDB.</p>
+              <ul class="chips project__chips"><li>Unity</li><li>C#</li><li>MongoDB</li></ul>
+              <div class="project__links">
+                <button type="button" class="text-link link-btn project__cs" data-open="modal-boo-or-bust">View more <span class="project__arrow" aria-hidden="true">→</span></button>
+              <a class="text-link project__github" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="reveal" style="--i: 2" data-cat="Graphic Design">
+          <article class="card project">
+            <button type="button" class="project__image-btn" data-open="modal-soi-booklet" aria-label="Open SOI Signatory 2026 Booklet details">
+              <img class="project__image" src="assets/cs-soi-booklet.jpg" alt="" loading="lazy" />
+            </button>
+            <div class="project__body">
+              <p class="project__type">Graphic Design</p>
+              <h3>SOI Signatory 2026 Booklet</h3>
+              <p class="project__text">An interactive event booklet for the SOI Signatory Competition 2026, with station clues, activities and stamp collection for the RP campus experience.</p>
+              <ul class="chips project__chips"><li>Graphic Design</li><li>Booklet Layout</li><li>Event Design</li><li>Adobe Illustrator</li></ul>
+              <div class="project__links">
+                <button type="button" class="text-link link-btn project__cs" data-open="modal-soi-booklet">View more <span class="project__arrow" aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal-foodhub" hidden>
+    <div class="modal__dialog modal__dialog--md" role="dialog" aria-modal="true" aria-labelledby="modal-foodhub-title" tabindex="-1">
+      <button type="button" class="modal__x" data-close aria-label="Close">✕</button>
+      <p class="modal__eyebrow">Web Application</p>
+      <h2 id="modal-foodhub-title" class="modal__title">FoodHub</h2>
+      <img class="modal__image" src="assets/cs-foodhub.jpg" alt="FoodHub screenshot" loading="lazy" />
+      <p class="modal__text">A food discovery web app for browsing food stalls and exploring available dishes, built full-stack with MongoDB, Docker and a basic CI/CD pipeline.</p>
+      <div class="modal__block">
+        <p class="modal__label">BUILT WITH</p>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>EJS</li><li>MongoDB</li><li>Docker</li><li>CI/CD</li></ul>
+      </div>
+          <section class="contrib" aria-label="My contribution">
+            <p class="contrib__label">My contribution</p>
+            <div class="contrib__cols">
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>01 /</span> What I built</h3>
+              <p>The CI/CD pipeline that runs automated tests during development and deployment.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>02 /</span> Challenge solved</h3>
+              <p>Making development and deployment more reliable by adding automated testing to the pipeline.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>03 /</span> What I learned</h3>
+              <p>Hands-on experience setting up CI/CD and automated testing.</p>
+            </div>
+            </div>
+          </section>
+      <div class="modal__actions">
+        <a class="btn-sm" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <button type="button" class="btn-sm btn-sm--dark" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="modal-pawcare" hidden>
+    <div class="modal__dialog modal__dialog--md" role="dialog" aria-modal="true" aria-labelledby="modal-pawcare-title" tabindex="-1">
+      <button type="button" class="modal__x" data-close aria-label="Close">✕</button>
+      <p class="modal__eyebrow">Web Application</p>
+      <h2 id="modal-pawcare-title" class="modal__title">PawCare</h2>
+      <img class="modal__image" src="assets/cs-pawcare.jpg" alt="PawCare screenshot" loading="lazy" />
+      <p class="modal__text">A pet care management platform where users manage pet profiles and access pet-related services, with dynamic pages and a MySQL database.</p>
+      <div class="modal__block">
+        <p class="modal__label">BUILT WITH</p>
+        <ul class="chips"><li>MySQL</li><li>CSS</li><li>JavaScript</li><li>EJS</li></ul>
+      </div>
+          <section class="contrib" aria-label="My contribution">
+            <p class="contrib__label">My contribution</p>
+            <div class="contrib__cols">
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>01 /</span> What I built</h3>
+              <p>The customer dashboard, plus create, view, update and delete for pet profiles.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>02 /</span> Challenge solved</h3>
+              <p>Letting pet owners manage their own pet profiles, with every change saved to a MySQL database.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>03 /</span> What I learned</h3>
+              <p>Building full CRUD features in Node.js and connecting them to MySQL.</p>
+            </div>
+            </div>
+          </section>
+      <div class="modal__actions">
+        <a class="btn-sm" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <button type="button" class="btn-sm btn-sm--dark" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="modal-hexabloom" hidden>
+    <div class="modal__dialog modal__dialog--md" role="dialog" aria-modal="true" aria-labelledby="modal-hexabloom-title" tabindex="-1">
+      <button type="button" class="modal__x" data-close aria-label="Close">✕</button>
+      <p class="modal__eyebrow">Web Application</p>
+      <h2 id="modal-hexabloom-title" class="modal__title">HexaBloom</h2>
+      <img class="modal__image" src="assets/cs-hexabloom.jpg" alt="HexaBloom screenshot" loading="lazy" />
+      <p class="modal__text">A student learning platform for study organisation, with homework tracking, notes, a calendar and an AI-powered assistant.</p>
+      <div class="modal__block">
+        <p class="modal__label">BUILT WITH</p>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>EJS</li></ul>
+      </div>
+          <section class="contrib" aria-label="My contribution">
+            <p class="contrib__label">My contribution</p>
+            <div class="contrib__cols">
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>01 /</span> What I built</h3>
+              <p>Research and tests of AI data retrieval with NotebookLM and Ollama for the learning assistant.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>02 /</span> Challenge solved</h3>
+              <p>Making the AI assistant&#x27;s answers more relevant by exploring Retrieval-Augmented Generation (RAG).</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>03 /</span> What I learned</h3>
+              <p>How RAG works, and how to test AI tools for useful, relevant answers.</p>
+            </div>
+            </div>
+          </section>
+      <div class="modal__actions">
+        <a class="btn-sm" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <button type="button" class="btn-sm btn-sm--dark" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="modal-phishing" hidden>
+    <div class="modal__dialog modal__dialog--md" role="dialog" aria-modal="true" aria-labelledby="modal-phishing-title" tabindex="-1">
+      <button type="button" class="modal__x" data-close aria-label="Close">✕</button>
+      <p class="modal__eyebrow">Interactive Web Game</p>
+      <h2 id="modal-phishing-title" class="modal__title">Phishing Game</h2>
+      <img class="modal__image" src="assets/cs-phishing.jpg" alt="Phishing Game screenshot" loading="lazy" />
+      <p class="modal__text">A story-driven web game that builds phishing awareness, using Firebase for data storage.</p>
+      <div class="modal__block">
+        <p class="modal__label">BUILT WITH</p>
+        <ul class="chips"><li>Firebase</li><li>CSS</li><li>JavaScript</li><li>EJS</li></ul>
+      </div>
+          <section class="contrib" aria-label="My contribution">
+            <p class="contrib__label">My contribution</p>
+            <div class="contrib__cols">
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>01 /</span> What I built</h3>
+              <p>Manual test runs of the game, checking gameplay and the user experience.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>02 /</span> Challenge solved</h3>
+              <p>Finding bugs so the interactive features worked as intended.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>03 /</span> What I learned</h3>
+              <p>Manual testing and QA: spotting bugs and judging the player&#x27;s experience.</p>
+            </div>
+            </div>
+          </section>
+      <div class="modal__actions">
+        <a class="btn-sm" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <button type="button" class="btn-sm btn-sm--dark" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="modal-boo-or-bust" hidden>
+    <div class="modal__dialog modal__dialog--md" role="dialog" aria-modal="true" aria-labelledby="modal-boo-or-bust-title" tabindex="-1">
+      <button type="button" class="modal__x" data-close aria-label="Close">✕</button>
+      <p class="modal__eyebrow">Game Development</p>
+      <h2 id="modal-boo-or-bust-title" class="modal__title">Boo or Bust</h2>
+      <img class="modal__image" src="assets/cs-boo-or-bust.jpg" alt="Boo or Bust screenshot" loading="lazy" />
+      <p class="modal__text">A Halloween-themed escape adventure in Unity with interactive puzzles, character exploration and challenges, storing gameplay data in MongoDB.</p>
+      <div class="modal__block">
+        <p class="modal__label">BUILT WITH</p>
+        <ul class="chips"><li>Unity</li><li>C#</li><li>MongoDB</li></ul>
+      </div>
+          <section class="contrib" aria-label="My contribution">
+            <p class="contrib__label">My contribution</p>
+            <div class="contrib__cols">
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>01 /</span> What I built</h3>
+              <p>Interactive game features, developed together with my team in Unity.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>02 /</span> Challenge solved</h3>
+              <p>Making the escape adventure engaging for players at the joint SOI, SEG and SSH event.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>03 /</span> What I learned</h3>
+              <p>Working in a team on game development with Unity and C#.</p>
+            </div>
+            </div>
+          </section>
+      <div class="modal__actions">
+        <a class="btn-sm" href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <button type="button" class="btn-sm btn-sm--dark" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="modal-soi-booklet" hidden>
+    <div class="modal__dialog modal__dialog--md" role="dialog" aria-modal="true" aria-labelledby="modal-soi-booklet-title" tabindex="-1">
+      <button type="button" class="modal__x" data-close aria-label="Close">✕</button>
+      <p class="modal__eyebrow">Graphic Design</p>
+      <h2 id="modal-soi-booklet-title" class="modal__title">SOI Signatory 2026 Booklet</h2>
+      <img class="modal__image" src="assets/cs-soi-booklet.jpg" alt="SOI Signatory 2026 Booklet screenshot" loading="lazy" />
+      <p class="modal__text">An interactive event booklet for the SOI Signatory Competition 2026, with station clues, activities and stamp collection for the RP campus experience.</p>
+      <div class="modal__block">
+        <p class="modal__label">BUILT WITH</p>
+        <ul class="chips"><li>Graphic Design</li><li>Booklet Layout</li><li>Event Design</li><li>Adobe Illustrator</li></ul>
+      </div>
+          <section class="contrib" aria-label="My contribution">
+            <p class="contrib__label">My contribution</p>
+            <div class="contrib__cols">
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>01 /</span> What I built</h3>
+              <p>The booklet&#x27;s visual presentation, typography and page layouts.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>02 /</span> Challenge solved</h3>
+              <p>Keeping clues, activities and stamp pages cohesive and easy to follow.</p>
+            </div>
+            <div class="contrib__col">
+              <h3 class="contrib__head"><span>03 /</span> What I learned</h3>
+              <p>Typography, layout and visual communication for an event audience.</p>
+            </div>
+            </div>
+          </section>
+      <div class="modal__actions">
+        <button type="button" class="btn-sm btn-sm--dark" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__name">May Thinzar Htet</p>
+        <p class="footer__role">Full-Stack Developer &amp; UI/UX Designer</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <p class="footer__label">Navigate</p>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="achievements.html">Achievements</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__label">Connect</p>
+          <a href="https://www.linkedin.com/in/may-thinzar-htet" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/mthinzar" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="mailto:mthinzar2005@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer__rule" />
+    <div class="footer__bottom">
+      <span>© 2026 May Thinzar Htet</span>
+      <button type="button" class="footer__top-btn" data-back-to-top>Back to top ↑</button>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
